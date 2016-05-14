@@ -1,4 +1,5 @@
 # CSS Style Guidelines
+Coding style for css development.
 
 ***
 
