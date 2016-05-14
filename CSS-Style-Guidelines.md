@@ -1,3 +1,7 @@
+# CSS Style Guidelines
+
+***
+
 **Almost all elements should have a class defined**
 
 ***
