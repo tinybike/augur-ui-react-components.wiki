@@ -1,1 +1,2 @@
+[Components Style Guidelines](Components Style Guidelines)
 [CSS Style Guidelines](CSS Style Guidelines)
