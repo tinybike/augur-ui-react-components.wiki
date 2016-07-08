@@ -1,4 +1,4 @@
-- `selectors` object keys should map to a single selector file in augur and a single assertion file in aurc
+- Each key of the `selectors` object should map to a single selector file in augur, and a single assertion file in aurc
 
 - always export a single final assertion at the top of the assertion file: `export default function (positionsSummary) {...`
 
