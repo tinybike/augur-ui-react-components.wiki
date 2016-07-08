@@ -13,7 +13,7 @@ module.exports = {
 };
 ```
 
-- there could be helper functions within an assertion file, but they are not exported:
+- there could be helper functions within an assertion file, but they should not be exported:
 
 ```
 export default function (positionsMarkets) {
