@@ -49,6 +49,23 @@ function assertPosition(position) {
 }
 ```
 
+- use `describe` and `it` effectively:
+
+```
+export default function (actual, label = 'Formatted number') {
+	describe(label, () => {
+		describe('value', () => {
+			it('should exist', () => {
+				assert.isDefined(actual.value, `'value' isn't defined`);
+			});
+
+			it('should be a number', () => {
+				assert.isNumber(actual.value, `'value' isn't a number`);
+			});
+		});
+	});
+}
+```
 - use es6: `import { assert } from 'chai';`, `export default function`
 
 - use only lower case file names separate by a dash: `create-market-form` instead of `createMarketForm`
